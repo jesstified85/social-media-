@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-05T04:13:59Z",
+ "updatedAt": "2026-11-17T19:45:37Z",
  "posts": [
   {
    "id": "2026-10-17-article",
@@ -1066,6 +1066,23 @@
    "assetType": "video/mp4"
   },
   {
+   "id": "2026-11-17-giveaway",
+   "date": "2026-11-17",
+   "type": "reel",
+   "order": 1.3,
+   "platform": "Instagram + Facebook",
+   "status": "posted",
+   "title": "Giveaway: Lehi Roller Mills $200 baking bundle (Favorite Things 5 of 8)",
+   "caption": "Baking season just got a whole lot sweeter. 🍪\n\nWin a $200 baking bundle from Lehi Roller Mills: buttermilk biscuit mix, blueberry muffin mix, sugar cookie mix, mint chocolate chip brownie mix and vanilla cream syrup.\n\nHow to enter:\n1. Tap the link in our bio\n2. Join FoundHer free and tap Enter\n3. Invite friends for bonus entries (up to 5)\n\nEntries close Saturday, Nov 21 at 11:59 PM MT. The winner is announced Nov 22 in the FoundHer app.\n\nThank you, Lehi Roller Mills, for being one of our favorite things!\n\nFree to enter. Utah residents 18+. Not sponsored, endorsed or administered by Instagram.",
+   "hashtags": "#FoundHerTribe #FoundHerFavoriteThings #LehiRollerMills #Giveaway #UtahGiveaway #Lehi #UtahCounty #ShopLocalUtah",
+   "links": {
+    "instagram": "https://foundhertribe.app/enter/favorite-things-lehi-roller-mills?utm_source=instagram&utm_medium=social&utm_campaign=favorite-things",
+    "facebook": "https://foundhertribe.app/enter/favorite-things-lehi-roller-mills?utm_source=facebook&utm_medium=social&utm_campaign=favorite-things"
+   },
+   "linktreeTitle": "Win a $200 Lehi Roller Mills baking bundle",
+   "notes": "Posted to Instagram Nov 17 with @lehimills tagged. Footage is free Pexels stock (not Lehi Roller Mills' own baking). Full-quality file: Downloads/FoundHer Favorite Things edits/FoundHer-FavoriteThings-5-LehiRollerMills-Reel-9x16-FINAL.mp4."
+  },
+  {
    "id": "2026-11-17-reel",
    "date": "2026-11-17",
    "type": "reel",
@@ -1130,6 +1147,25 @@
    "notes": "Cross-post of today's weekday reel. You can add a trending sound at low volume under the original audio.",
    "asset": "assets/2026-11-18-weekday.mp4",
    "assetName": "FoundHer-Weekday-2026-11-18-Post51-TikTok-9x16.mp4"
+  },
+  {
+   "id": "2026-11-19-giveaway",
+   "date": "2026-11-19",
+   "type": "reel",
+   "order": 1.3,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Giveaway: Hale Centre Theatre, 4 tickets (Favorite Things 6 of 8)",
+   "caption": "Girls' night at the theatre? Yes, please. 🎭\n\nWin 4 tickets to Hale Centre Theatre in Sandy ($300 value).\n\nHow to enter:\n1. Tap the link in our bio\n2. Join FoundHer free and tap Enter\n3. Invite friends for bonus entries (up to 5)\n\nEntries close Saturday, Nov 21 at 11:59 PM MT. The winner is announced Nov 22 in the FoundHer app.\n\nThank you, Hale Centre Theatre, for being one of our favorite things!\n\nFree to enter. Utah residents 18+. Not sponsored, endorsed or administered by Instagram.",
+   "hashtags": "#FoundHerTribe #FoundHerFavoriteThings #HaleCentreTheatre #Giveaway #UtahGiveaway #SandyUtah #UtahTheatre #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/enter/favorite-things-hale-theatre-1?utm_source=instagram&utm_medium=social&utm_campaign=favorite-things",
+    "facebook": "https://foundhertribe.app/enter/favorite-things-hale-theatre-1?utm_source=facebook&utm_medium=social&utm_campaign=favorite-things"
+   },
+   "linktreeTitle": "Win 4 Hale Centre Theatre tickets",
+   "asset": "assets/2026-11-19-giveaway.mp4",
+   "assetName": "FoundHer-FavoriteThings-6-HaleTheatre1-Reel-9x16.mp4",
+   "notes": "Tag @halecentretheatre (use Tag people). Footage is Hale's own Joseph promo (supplied by Jess); the show's closing title card and soundtrack were removed and replaced with the Favorite Things music. Entries close Sat Nov 21, 11:59 PM MT; winner drawn Sun Nov 22. Full-quality file: Downloads/FoundHer Favorite Things edits/FoundHer-FavoriteThings-6-HaleTheatre1-Reel-9x16-FINAL.mp4."
   },
   {
    "id": "2026-11-19-weekday",
