@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-17T19:45:37Z",
+ "updatedAt": "2026-12-15T20:00:31Z",
  "posts": [
   {
    "id": "2026-10-17-article",
@@ -2862,6 +2862,20 @@
    "order": 2.4
   },
   {
+   "id": "2027-01-04-monday-reset",
+   "date": "2027-01-04",
+   "order": 0.5,
+   "type": "quote",
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Monday reset: one word for your week",
+   "caption": "New week, fresh start.\n\nDrop one word for what you want more of this week: Peace, Focus, Joy or Courage? Or tell us your own.\n\nIf your word is \"connection\", this week's events are waiting in the FoundHer Tribe app. Come alone. Leave with friends.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #MondayMotivation #NewWeek #UtahWomen #SaltLakeCity #UtahCounty",
+   "links": {},
+   "notes": "POST MONDAY 8:00 AM MT (week 1 of a 4-week timing test; compare reach and comments with our usual posting time in Insights). Graphic: calm card in the brand palette reading \"One word for your week: Peace. Focus. Joy. Courage.\" (or quiet morning b-roll as a Reel). Same morning, post a Story with this week's events and a link sticker. Reply to every one-word comment. Source: UpGrow (Oli) content idea, adapted to FoundHer voice (Dec 15 2026). See strategy doc 'FoundHer Instagram posting strategy: UpGrow intel'.",
+   "assetNote": "Graphic to make: 1080x1350 card (or morning b-roll Reel)."
+  },
+  {
    "id": "2027-01-04-weekday",
    "date": "2027-01-04",
    "type": "reel",
@@ -2888,6 +2902,20 @@
    "id": "2027-01-04-weekday-tiktok",
    "date": "2027-01-04",
    "order": 2.4
+  },
+  {
+   "id": "2027-01-05-friendship-reel",
+   "date": "2027-01-05",
+   "order": 0.5,
+   "type": "reel",
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Reel: Nobody tells you how hard it is to make friends as an adult",
+   "caption": "Nobody tells you how hard it is to make friends as an adult.\n\nSchool did it for us. Then life got busy, people moved, and \"let's grab coffee sometime\" never turned into an actual coffee.\n\n3 things that actually work:\n1. Say yes to the thing, even if you go alone\n2. Ask one real question, not just \"what do you do?\"\n3. Follow up within 48 hours: \"So good to meet you. Want to come to the next one?\"\n\nDrop a 🙋‍♀️ and your city below. Your people are looking for you, too.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #MakingFriendsAsAnAdult #AdultFriendship #UtahWomen #SaltLakeCity #UtahCounty",
+   "links": {},
+   "notes": "On-screen hook (first second): \"Nobody tells you how hard it is to make friends as an adult.\" Film 9:16, under 30 seconds, captions on screen so it works muted. Best: a member talking to camera or a street interview (\"What's the hardest part about making friends as an adult?\"); fallback: b-roll of coffee or a walk with the 3 tips as text. Reply to each 🙋‍♀️ comment with an upcoming event near her city. Can cross-post as TikTok. Source: UpGrow (Oli) content idea, adapted to FoundHer voice (Dec 15 2026). See strategy doc 'FoundHer Instagram posting strategy: UpGrow intel'.",
+   "assetNote": "Video to film: member talking head or street interview (or b-roll with text)."
   },
   {
    "id": "2027-01-05-weekday",
@@ -2918,6 +2946,20 @@
    "order": 2.4
   },
   {
+   "id": "2027-01-06-boundaries-carousel",
+   "date": "2027-01-06",
+   "order": 0.5,
+   "type": "guide",
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Carousel: 5 boundaries that protect your energy this season (7 slides)",
+   "caption": "Boundaries aren't walls. They're how you protect your energy for the people who matter.\n\nSwipe for 5 you can start this week, then save this for the day you need the reminder.\n\nWhich one is hardest for you? Drop the number below.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #Boundaries #SelfCare #PersonalGrowth #UtahWomen #SaltLakeCity",
+   "links": {},
+   "notes": "Slide text (1080x1350, brand palette, one idea per slide):\n1. 5 boundaries that protect your energy this season\n2. You can say no without a reason. \"No, but thank you for thinking of me\" is a full sentence.\n3. Protect your alone time. Put it on the calendar like any other plan.\n4. Log off at a set time. The email will still be there tomorrow.\n5. Stop over-explaining. Not everyone is owed access to you.\n6. Check in on the friends who fill your cup. A two-minute voice memo counts.\n7. Friendship is part of self-care. Save this for the week you need it. Come sit with us.\nGoal of this format: saves. Source: UpGrow (Oli) content idea, adapted to FoundHer voice (Dec 15 2026). See strategy doc 'FoundHer Instagram posting strategy: UpGrow intel'.",
+   "assetNote": "Slides to design (7 x 1080x1350) from the slide text in Notes."
+  },
+  {
    "id": "2027-01-06-weekday",
    "date": "2027-01-06",
    "type": "reel",
@@ -2944,6 +2986,20 @@
    "id": "2027-01-06-weekday-tiktok",
    "date": "2027-01-06",
    "order": 2.4
+  },
+  {
+   "id": "2027-01-07-collab-recap",
+   "date": "2027-01-07",
+   "order": 0.5,
+   "type": "recap",
+   "platform": "Instagram + Facebook",
+   "status": "draft",
+   "title": "Collab recap: weekly meetup with [venue] (venue and date to confirm)",
+   "caption": "That's a wrap on this week's meetup at @[venue]! 💛\n\nThank you to @[venue] for having us. [One line about the venue: what they're known for or what we did.]\n\nSo many women walked in on their own and walked out with new friends. That's the whole point.\n\nTag the friend you'd bring next time. Come alone. Leave with friends.\n\nNext meetup details are in the FoundHer Tribe app.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #SupportLocal #UtahCounty #SaltLakeCity",
+   "links": {},
+   "notes": "POST AS AN INSTAGRAM COLLAB: in the post's Tag people step choose Invite collaborator and add the venue's account so it shows on both feeds (they must accept). Move this to the day after the first January meetup and fill in the [venue] parts. 5 to 8 meetup photos as a carousel, or a 20 to 30 second recap Reel. Only show members who are happy to be posted. Make this a standing format for every weekly meetup. Source: UpGrow (Oli) content idea, adapted to FoundHer voice (Dec 15 2026). See strategy doc 'FoundHer Instagram posting strategy: UpGrow intel'.",
+   "assetNote": "Needs meetup photos or footage, the venue's Instagram handle, and the confirmed date."
   },
   {
    "id": "2027-01-07-weekday",
