@@ -32,6 +32,9 @@ def H(size, *lines, gap=None):
 def B(text, size=40): return {"kind": "body", "text": text, "size": size}
 def E(text): return {"kind": "eyebrow", "text": text, "rule": True, "gap": 46}
 def L(text): return {"kind": "bullet", "text": text}
+def P(src, height=640, focus=0.5): return {"kind": "image", "src": src, "height": height, "focus": focus, "gap": 48}
+SWIG_PHOTO = "tools/reels/photos/auction-swig-card.jpg"      # the photo on the app's Swig auction listing
+TARGET_PHOTO = "tools/reels/photos/auction-target-card.jpg"  # the photo on the app's Target auction listing
 
 def spec(theme, category, scenes, end):
     t, out = 0.0, []
@@ -44,8 +47,11 @@ def spec(theme, category, scenes, end):
     total = round(end["start"] + 2.5, 1)
     stills = [0] + [round(s["start"] + 1.8, 1) for s in out[1:]] + [round(total - 0.5, 1)]
     return {"theme": theme, "category": category, "duration": total, "still_times": stills,
-            "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
-            "scenes": out, "end_card": end}
+            "photo_source": ("Photos are the images on the app's own Swig and Target auction listings."
+                             if any(it["kind"] == "image" for sc in out for it in sc["items"])
+                             else "Text-only layout on FoundHer brand plates; no third-party photos."),
+            "scenes": [dict(sc, top=440) if any(it["kind"] == "image" for it in sc["items"]) else sc for sc in out],
+            "end_card": end}
 
 # ---------- Reels (one per event / auction / question) ----------
 REELS = {
@@ -80,18 +86,18 @@ REELS = {
     dict(title="Getting Rid of the Old to Make Space for the New!", summary="Wednesday, March 17, 12 to 2 PM at TribeHouse, Pleasant Grove.",
          eyebrow="RESERVE YOUR SPOT, IN THE APP", button="RESERVE MY SPOT")),
  "auction-swig": spec("terracotta", "Auctions", [
-    (4.0, [H(100, ("Your coins could", False), ("win you Swig.", True))]),
+    (4.0, [H(100, ("Your coins could", False), ("win you Swig.", True)), P(SWIG_PHOTO, 700, 0.55)]),
     (4.2, [E("UP FOR BIDS"), B("A $50 Swig gift card. Bid your coins, not cash.", 42)]),
     (4.2, [E("HOW IT WORKS"), L("Highest bid when the auction closes wins"), L("Outbid? Your coins come straight back"), L("Pick it up at TribeHouse on Tuesdays, 10 AM to 3 PM")])],
     dict(title="$50 Swig gift card", summary="Bid your coins in the FoundHer app.", eyebrow="BID YOUR COINS, IN THE APP", button="BID NOW")),
  "auction-target": spec("sage", "Auctions", [
-    (4.0, [H(100, ("A Target run,", False), ("paid for with coins.", True))]),
+    (4.0, [H(100, ("A Target run,", False), ("paid for with coins.", True)), P(TARGET_PHOTO, 760, 0.3)]),
     (4.2, [E("UP FOR BIDS"), B("A $50 Target gift card. Bid your coins, not cash.", 42)]),
     (4.2, [E("HOW IT WORKS"), L("Highest bid when the auction closes wins"), L("Outbid? Your coins come straight back")])],
     dict(title="$50 Target gift card", summary="Bid your coins in the FoundHer app.", eyebrow="BID YOUR COINS, IN THE APP", button="BID NOW")),
  "auction-both": spec("rose", "Auctions", [
-    (4.0, [H(100, ("Two prizes.", False), ("Bid your coins.", True))]),
-    (4.2, [E("UP FOR BIDS"), L("$50 Swig gift card"), L("$50 Target gift card")]),
+    (4.0, [H(100, ("Two prizes.", False), ("Bid your coins.", True)), P(SWIG_PHOTO, 700, 0.55)]),
+    (4.2, [E("UP FOR BIDS"), L("$50 Swig gift card"), L("$50 Target gift card"), P(TARGET_PHOTO, 600, 0.3)]),
     (4.2, [E("EARN COINS"), L("Come to events"), L("Answer the Daily Question"), L("Connect with other women")])],
     dict(title="FoundHer auctions", summary="Two gift cards are up for bids now.", eyebrow="BID YOUR COINS, IN THE APP", button="SEE THE AUCTIONS")),
 }

@@ -8,12 +8,12 @@
     10.0,
     14.0
   ],
-  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "photo_source": "Photos are the images on the app's own Swig and Target auction listings.",
   "scenes": [
     {
       "start": 0.0,
       "end": 4.0,
-      "top": 600,
+      "top": 440,
       "items": [
         {
           "kind": "headline",
@@ -28,6 +28,13 @@
               true
             ]
           ]
+        },
+        {
+          "kind": "image",
+          "src": "tools/reels/photos/auction-target-card.jpg",
+          "height": 760,
+          "focus": 0.3,
+          "gap": 48
         }
       ],
       "instant": true
