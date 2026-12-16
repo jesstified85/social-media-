@@ -1,0 +1,88 @@
+{
+  "theme": "terracotta",
+  "category": "Auctions",
+  "duration": 14.5,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.0
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 100,
+          "lines": [
+            [
+              "Your coins could",
+              false
+            ],
+            [
+              "win you Swig.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "UP FOR BIDS",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "body",
+          "text": "A $50 Swig gift card. Bid your coins, not cash.",
+          "size": 42
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "HOW IT WORKS",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "bullet",
+          "text": "Highest bid when the auction closes wins"
+        },
+        {
+          "kind": "bullet",
+          "text": "Outbid? Your coins come straight back"
+        },
+        {
+          "kind": "bullet",
+          "text": "Pick it up at TribeHouse on Tuesdays, 10 AM to 3 PM"
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "$50 Swig gift card",
+    "summary": "Bid your coins in the FoundHer app.",
+    "eyebrow": "BID YOUR COINS, IN THE APP",
+    "button": "BID NOW",
+    "start": 12.0
+  }
+}

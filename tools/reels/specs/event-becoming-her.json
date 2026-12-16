@@ -1,0 +1,92 @@
+{
+  "theme": "sage",
+  "category": "Events",
+  "duration": 14.5,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.0
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 100,
+          "lines": [
+            [
+              "New year.",
+              false
+            ],
+            [
+              "More deeply you.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "BECOMING HER",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "body",
+          "text": "A 7-week FoundHer Academy with Kimberly Rash. Join online from home.",
+          "size": 40
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "TOGETHER WE'LL EXPLORE",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "bullet",
+          "text": "Stillness and self-awareness"
+        },
+        {
+          "kind": "bullet",
+          "text": "Core values"
+        },
+        {
+          "kind": "bullet",
+          "text": "Emotional resilience"
+        },
+        {
+          "kind": "bullet",
+          "text": "The power of your thoughts"
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "Becoming HER",
+    "summary": "Starts Wednesday, January 13. Wednesdays, 12 to 2 PM MT. Online.",
+    "eyebrow": "SAVE YOUR SEAT, IN THE APP",
+    "button": "SAVE MY SEAT",
+    "start": 12.0
+  }
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T20:00:31Z",
+ "updatedAt": "2026-12-16T22:24:32+00:00",
  "posts": [
   {
    "id": "2026-10-17-article",
@@ -2317,14 +2317,24 @@
    "assetName": "FoundHer-Weekday-2026-12-17-Post58-TikTok-9x16.mp4"
   },
   {
-   "assetNote": "Waiting on event details from Bella and Sophie.",
+   "id": "2026-12-18-event",
    "date": "2026-12-18",
+   "type": "event",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Event promotion (event to confirm)",
-   "type": "event",
-   "id": "2026-12-18-event"
+   "status": "review",
+   "title": "Event: Becoming HER (starts Wednesday, January 13)",
+   "caption": "New year, more deeply you.\n\nBecoming HER is a 7-week FoundHer Academy, taught online by Kimberly Rash. Together we'll explore stillness, self-awareness, core values, emotional resilience and the power of your thoughts, with practical tools to feel more grounded and trust yourself.\n\nJoin from the comfort of your own home.\n\nStarts Wednesday, January 13 · Wednesdays, 12 to 2 PM MT · Online\nSave your seat, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #BecomingHER #UtahWomen #PersonalGrowth #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/becoming-her?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/becoming-her?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Becoming HER: starts Jan 13 (online)",
+   "asset": "assets/event-becoming-her.mp4",
+   "assetName": "FoundHer-2026-12-18-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($500 launch price) and the BECOMINGHER50 code (first 10 women only) left out on purpose; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2026-12-18-weekday",
@@ -2387,14 +2397,24 @@
    "notes": "Daily TikTok slot. New TikTok video to be added by Sophie and Bella."
   },
   {
-   "assetNote": "Waiting on the auction link.",
+   "id": "2026-12-20-auction",
    "date": "2026-12-20",
+   "type": "auction",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Auction feature (item to confirm)",
-   "type": "auction",
-   "id": "2026-12-20-auction"
+   "status": "review",
+   "title": "Auction: $50 Swig gift card",
+   "caption": "Your coins could win you a $50 Swig gift card.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back. The winner picks it up at TribeHouse on Tuesdays between 10 AM and 3 PM.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Swig #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Swig gift card",
+   "asset": "assets/auction-swig.mp4",
+   "assetName": "FoundHer-2026-12-20-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
   },
   {
    "id": "2026-12-20-tiktok",
@@ -2409,14 +2429,44 @@
    "notes": "Daily TikTok slot. New TikTok video to be added by Sophie and Bella."
   },
   {
-   "assetNote": "Waiting on event details from Bella and Sophie.",
+   "id": "2026-12-20-daily-question",
+   "date": "2026-12-20",
+   "type": "app",
+   "order": 2,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Daily Question: What's one thing you'd love to try for the first time this winter?",
+   "caption": "What's one thing you'd love to try for the first time this winter?\n\nThat's today's Daily Question in the FoundHer app. Answer it, read what other women shared and send a heart.\n\nAnswer in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #DailyQuestion #MakingFriendsAsAnAdult #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/daily-question?utm_source=instagram&utm_medium=social&utm_campaign=daily_question",
+    "facebook": "https://foundhertribe.app/daily-question?utm_source=facebook&utm_medium=social&utm_campaign=daily_question"
+   },
+   "linktreeTitle": "Answer today's Daily Question",
+   "asset": "assets/2026-12-20-daily-question.mp4",
+   "assetName": "FoundHer-2026-12-20-daily-question.mp4",
+   "assetType": "video/mp4",
+   "notes": "The published Daily Question for this date, read from the app on 16 Dec 2026. Reel is silent; add music in Instagram."
+  },
+  {
+   "id": "2026-12-21-event",
    "date": "2026-12-21",
+   "type": "event",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Event promotion (event to confirm)",
-   "type": "event",
-   "id": "2026-12-21-event"
+   "status": "review",
+   "title": "Event: The Art of Thriving (Thursday, January 7)",
+   "caption": "You're invited to an evening just for you.\n\nThe Art of Thriving: Creating a Life of Health, Balance & Joy. A FoundHER Wellness Experience with featured speakers Kara Elmore and Jen Krebs, all about wellness, connection and learning how to truly thrive.\n\nCome alone. Leave with friends.\n\nThursday, January 7 · 6:30 PM · TribeHouse, Pleasant Grove\nEarly bird tickets are $25 for a limited time (regular $49). Reserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Jan 7: The Art of Thriving at TribeHouse",
+   "asset": "assets/event-art-of-thriving.mp4",
+   "assetName": "FoundHer-2026-12-21-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Early bird $25 / regular $49 from the listing; check the early bird is still on before posting. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2026-12-21-weekday",
@@ -2495,14 +2545,24 @@
    "assetName": "FoundHer-Weekday-2026-12-22-Post45-TikTok-9x16.mp4"
   },
   {
-   "assetNote": "Waiting on the auction link.",
+   "id": "2026-12-23-auction",
    "date": "2026-12-23",
+   "type": "auction",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Auction feature (item to confirm)",
-   "type": "auction",
-   "id": "2026-12-23-auction"
+   "status": "review",
+   "title": "Auction: $50 Target gift card",
+   "caption": "A $50 Target run, paid for with coins.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Target #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Target gift card",
+   "asset": "assets/auction-target.mp4",
+   "assetName": "FoundHer-2026-12-23-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
   },
   {
    "id": "2026-12-23-weekday",
@@ -2575,15 +2635,24 @@
    "assetName": "FoundHer-Weekday-2026-12-24-Post46-TikTok-9x16.mp4"
   },
   {
-   "assetNote": "Waiting on event details from Bella and Sophie.",
+   "id": "2026-12-25-event",
    "date": "2026-12-25",
-   "notes": "Christmas Day. Confirm whether to post.",
+   "type": "event",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Event promotion (event to confirm)",
-   "type": "event",
-   "id": "2026-12-25-event"
+   "status": "review",
+   "title": "Event: Creating More Connection in Our Relationships (Wednesday, February 17)",
+   "caption": "Something to look forward to in the new year. Merry Christmas from all of us at FoundHer.\n\nJon and Ashley Lefrandt join the FoundHer 2027 Speaker Series to talk about creating more connection in our relationships. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, February 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Feb 17: Jon & Ashley Lefrandt at TribeHouse",
+   "asset": "assets/event-lefrandt.mp4",
+   "assetName": "FoundHer-2026-12-25-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2026-12-25-weekday",
@@ -2646,14 +2715,24 @@
    "notes": "Daily TikTok slot. New TikTok video to be added by Sophie and Bella."
   },
   {
-   "assetNote": "Waiting on the auction link.",
+   "id": "2026-12-27-auction",
    "date": "2026-12-27",
+   "type": "auction",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Auction feature (item to confirm)",
-   "type": "auction",
-   "id": "2026-12-27-auction"
+   "status": "review",
+   "title": "Auctions: two gift cards up for bids (Swig and Target)",
+   "caption": "Two prizes are up for bids in the app right now.\n\nA $50 Swig gift card and a $50 Target gift card. Bid your coins, not cash, and if someone outbids you, your coins come straight back.\n\nEarn coins by coming to events, answering the Daily Question and connecting with other women.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Two gift cards up for bids",
+   "asset": "assets/auction-both.mp4",
+   "assetName": "FoundHer-2026-12-27-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
   },
   {
    "id": "2026-12-27-tiktok",
@@ -2668,14 +2747,44 @@
    "notes": "Daily TikTok slot. New TikTok video to be added by Sophie and Bella."
   },
   {
-   "assetNote": "Waiting on event details from Bella and Sophie.",
+   "id": "2026-12-27-daily-question",
+   "date": "2026-12-27",
+   "type": "app",
+   "order": 2,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Daily Question: What's the most thoughtful gift you've ever given someone?",
+   "caption": "What's the most thoughtful gift you've ever given someone?\n\nThat's today's Daily Question in the FoundHer app. Answer it, read what other women shared and send a heart.\n\nAnswer in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #DailyQuestion #MakingFriendsAsAnAdult #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/daily-question?utm_source=instagram&utm_medium=social&utm_campaign=daily_question",
+    "facebook": "https://foundhertribe.app/daily-question?utm_source=facebook&utm_medium=social&utm_campaign=daily_question"
+   },
+   "linktreeTitle": "Answer today's Daily Question",
+   "asset": "assets/2026-12-27-daily-question.mp4",
+   "assetName": "FoundHer-2026-12-27-daily-question.mp4",
+   "assetType": "video/mp4",
+   "notes": "The published Daily Question for this date, read from the app on 16 Dec 2026. Reel is silent; add music in Instagram."
+  },
+  {
+   "id": "2026-12-28-event",
    "date": "2026-12-28",
+   "type": "event",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Event promotion (event to confirm)",
-   "type": "event",
-   "id": "2026-12-28-event"
+   "status": "review",
+   "title": "Event: RENEW Retreat (March 2 to 4, 2027)",
+   "caption": "Reconnect. Rediscover. Renew.\n\nThree beautiful days to nourish your mind, body, heart and soul. Guided meditations and Kundalini yoga, inspiring speakers and meaningful conversations, delicious healthy food and curated welcome bags.\n\nGather your girlfriends, or come and make new ones.\n\nMarch 2 to 4, 2027 · Park City, Utah\nShared rooms $1,200 and private rooms $1,500 per person, with a $500 deposit to hold your spot. Link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #RenewRetreat #ParkCity #WomensRetreat #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/renew-retreat?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/renew-retreat?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "RENEW Retreat: March 2 to 4, Park City",
+   "asset": "assets/event-renew.mp4",
+   "assetName": "FoundHer-2026-12-28-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Dates, room prices and deposit from the live listing. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2026-12-28-weekday",
@@ -2754,14 +2863,24 @@
    "assetName": "FoundHer-Weekday-2026-12-29-Post31-TikTok-9x16.mp4"
   },
   {
-   "assetNote": "Waiting on the auction link.",
+   "id": "2026-12-30-auction",
    "date": "2026-12-30",
+   "type": "auction",
    "order": 1,
    "platform": "Instagram + Facebook",
-   "status": "placeholder",
-   "title": "Auction feature (item to confirm)",
-   "type": "auction",
-   "id": "2026-12-30-auction"
+   "status": "review",
+   "title": "Auction: $50 Swig gift card",
+   "caption": "Treat yourself to Swig, with coins.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back. The winner picks it up at TribeHouse on Tuesdays between 10 AM and 3 PM.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Swig #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Swig gift card",
+   "asset": "assets/auction-swig.mp4",
+   "assetName": "FoundHer-2026-12-30-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
   },
   {
    "id": "2026-12-30-weekday",
@@ -2834,6 +2953,26 @@
    "assetName": "FoundHer-Weekday-2026-12-31-Post43-TikTok-9x16.mp4"
   },
   {
+   "id": "2027-01-01-event",
+   "date": "2027-01-01",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: The Art of Thriving (Thursday, January 7)",
+   "caption": "Start the new year with an evening just for you, next Thursday.\n\nThe Art of Thriving: Creating a Life of Health, Balance & Joy. A FoundHER Wellness Experience with featured speakers Kara Elmore and Jen Krebs, all about wellness, connection and learning how to truly thrive.\n\nCome alone. Leave with friends.\n\nThursday, January 7 · 6:30 PM · TribeHouse, Pleasant Grove\nEarly bird tickets are $25 for a limited time (regular $49). Reserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Jan 7: The Art of Thriving at TribeHouse",
+   "asset": "assets/event-art-of-thriving.mp4",
+   "assetName": "FoundHer-2027-01-01-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Early bird $25 / regular $49 from the listing; check the early bird is still on before posting. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
    "id": "2027-01-01-weekday",
    "date": "2027-01-01",
    "type": "reel",
@@ -2862,6 +3001,46 @@
    "order": 2.4
   },
   {
+   "id": "2027-01-03-auction",
+   "date": "2027-01-03",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Auction: $50 Target gift card",
+   "caption": "New year, new Target run. Bid your coins.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Target #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Target gift card",
+   "asset": "assets/auction-target.mp4",
+   "assetName": "FoundHer-2027-01-03-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
+  },
+  {
+   "id": "2027-01-03-daily-question",
+   "date": "2027-01-03",
+   "type": "app",
+   "order": 2,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Daily Question: What's your go-to way to recharge after a busy week?",
+   "caption": "What's your go-to way to recharge after a busy week?\n\nThat's today's Daily Question in the FoundHer app. Answer it, read what other women shared and send a heart.\n\nAnswer in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #DailyQuestion #MakingFriendsAsAnAdult #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/daily-question?utm_source=instagram&utm_medium=social&utm_campaign=daily_question",
+    "facebook": "https://foundhertribe.app/daily-question?utm_source=facebook&utm_medium=social&utm_campaign=daily_question"
+   },
+   "linktreeTitle": "Answer today's Daily Question",
+   "asset": "assets/2027-01-03-daily-question.mp4",
+   "assetName": "FoundHer-2027-01-03-daily-question.mp4",
+   "assetType": "video/mp4",
+   "notes": "The published Daily Question for this date, read from the app on 16 Dec 2026. Reel is silent; add music in Instagram."
+  },
+  {
    "id": "2027-01-04-monday-reset",
    "date": "2027-01-04",
    "order": 0.5,
@@ -2874,6 +3053,26 @@
    "links": {},
    "notes": "POST MONDAY 8:00 AM MT (week 1 of a 4-week timing test; compare reach and comments with our usual posting time in Insights). Graphic: calm card in the brand palette reading \"One word for your week: Peace. Focus. Joy. Courage.\" (or quiet morning b-roll as a Reel). Same morning, post a Story with this week's events and a link sticker. Reply to every one-word comment. Source: UpGrow (Oli) content idea, adapted to FoundHer voice (Dec 15 2026). See strategy doc 'FoundHer Instagram posting strategy: UpGrow intel'.",
    "assetNote": "Graphic to make: 1080x1350 card (or morning b-roll Reel)."
+  },
+  {
+   "id": "2027-01-04-event",
+   "date": "2027-01-04",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: The Art of Thriving (Thursday, January 7)",
+   "caption": "This Thursday: an evening of wellness and connection.\n\nThe Art of Thriving: Creating a Life of Health, Balance & Joy. A FoundHER Wellness Experience with featured speakers Kara Elmore and Jen Krebs, all about wellness, connection and learning how to truly thrive.\n\nCome alone. Leave with friends.\n\nThursday, January 7 · 6:30 PM · TribeHouse, Pleasant Grove\nEarly bird tickets are $25 for a limited time (regular $49). Reserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/the-art-of-thriving?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Jan 7: The Art of Thriving at TribeHouse",
+   "asset": "assets/event-art-of-thriving.mp4",
+   "assetName": "FoundHer-2027-01-04-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Early bird $25 / regular $49 from the listing; check the early bird is still on before posting. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2027-01-04-weekday",
@@ -2960,6 +3159,26 @@
    "assetNote": "Slides to design (7 x 1080x1350) from the slide text in Notes."
   },
   {
+   "id": "2027-01-06-auction",
+   "date": "2027-01-06",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Auctions: two gift cards up for bids (Swig and Target)",
+   "caption": "Your coins are worth more than you think.\n\nA $50 Swig gift card and a $50 Target gift card. Bid your coins, not cash, and if someone outbids you, your coins come straight back.\n\nEarn coins by coming to events, answering the Daily Question and connecting with other women.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Two gift cards up for bids",
+   "asset": "assets/auction-both.mp4",
+   "assetName": "FoundHer-2027-01-06-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
+  },
+  {
    "id": "2027-01-06-weekday",
    "date": "2027-01-06",
    "type": "reel",
@@ -3044,6 +3263,26 @@
    "notes": "Friendship quote. Sage background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
   },
   {
+   "id": "2027-01-08-event",
+   "date": "2027-01-08",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Becoming HER (starts Wednesday, January 13)",
+   "caption": "Becoming HER starts next Wednesday.\n\nBecoming HER is a 7-week FoundHer Academy, taught online by Kimberly Rash. Together we'll explore stillness, self-awareness, core values, emotional resilience and the power of your thoughts, with practical tools to feel more grounded and trust yourself.\n\nJoin from the comfort of your own home.\n\nStarts Wednesday, January 13 · Wednesdays, 12 to 2 PM MT · Online\nSave your seat, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #BecomingHER #UtahWomen #PersonalGrowth #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/becoming-her?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/becoming-her?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Becoming HER: starts Jan 13 (online)",
+   "asset": "assets/event-becoming-her.mp4",
+   "assetName": "FoundHer-2027-01-08-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($500 launch price) and the BECOMINGHER50 code (first 10 women only) left out on purpose; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
    "id": "2027-01-08-weekday",
    "date": "2027-01-08",
    "type": "reel",
@@ -3070,6 +3309,66 @@
    "id": "2027-01-08-weekday-tiktok",
    "date": "2027-01-08",
    "order": 2.4
+  },
+  {
+   "id": "2027-01-10-auction",
+   "date": "2027-01-10",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Auction: $50 Swig gift card",
+   "caption": "A $50 Swig gift card is up for bids.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back. The winner picks it up at TribeHouse on Tuesdays between 10 AM and 3 PM.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Swig #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Swig gift card",
+   "asset": "assets/auction-swig.mp4",
+   "assetName": "FoundHer-2027-01-10-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
+  },
+  {
+   "id": "2027-01-10-daily-question",
+   "date": "2027-01-10",
+   "type": "app",
+   "order": 2,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Daily Question: What's a compliment you received recently that stuck with you?",
+   "caption": "What's a compliment you received recently that stuck with you?\n\nThat's today's Daily Question in the FoundHer app. Answer it, read what other women shared and send a heart.\n\nAnswer in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #DailyQuestion #MakingFriendsAsAnAdult #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/daily-question?utm_source=instagram&utm_medium=social&utm_campaign=daily_question",
+    "facebook": "https://foundhertribe.app/daily-question?utm_source=facebook&utm_medium=social&utm_campaign=daily_question"
+   },
+   "linktreeTitle": "Answer today's Daily Question",
+   "asset": "assets/2027-01-10-daily-question.mp4",
+   "assetName": "FoundHer-2027-01-10-daily-question.mp4",
+   "assetType": "video/mp4",
+   "notes": "The published Daily Question for this date, read from the app on 16 Dec 2026. Reel is silent; add music in Instagram."
+  },
+  {
+   "id": "2027-01-11-event",
+   "date": "2027-01-11",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Becoming HER (starts Wednesday, January 13)",
+   "caption": "Becoming HER starts this Wednesday. There's still time to join.\n\nBecoming HER is a 7-week FoundHer Academy, taught online by Kimberly Rash. Together we'll explore stillness, self-awareness, core values, emotional resilience and the power of your thoughts, with practical tools to feel more grounded and trust yourself.\n\nJoin from the comfort of your own home.\n\nStarts Wednesday, January 13 · Wednesdays, 12 to 2 PM MT · Online\nSave your seat, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #BecomingHER #UtahWomen #PersonalGrowth #WomenSupportingWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/becoming-her?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/becoming-her?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Becoming HER: starts Jan 13 (online)",
+   "asset": "assets/event-becoming-her.mp4",
+   "assetName": "FoundHer-2027-01-11-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($500 launch price) and the BECOMINGHER50 code (first 10 women only) left out on purpose; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
   },
   {
    "id": "2027-01-11-weekday",
@@ -3128,6 +3427,26 @@
    "order": 2.4
   },
   {
+   "id": "2027-01-13-auction",
+   "date": "2027-01-13",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Auction: $50 Target gift card",
+   "caption": "A $50 Target gift card is up for bids.\n\nBid your coins, not cash. The highest bid when the auction closes wins, and if someone outbids you, your coins come straight back.\n\nTake a look in the app, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #FoundHerAuctions #Target #UtahCounty #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/auctions?utm_source=instagram&utm_medium=social&utm_campaign=auctions",
+    "facebook": "https://foundhertribe.app/auctions?utm_source=facebook&utm_medium=social&utm_campaign=auctions"
+   },
+   "linktreeTitle": "Bid your coins: $50 Target gift card",
+   "asset": "assets/auction-target.mp4",
+   "assetName": "FoundHer-2027-01-13-auction.mp4",
+   "assetType": "video/mp4",
+   "notes": "Prize facts from the live auction listing (16 Dec 2026). No end date, per Jess's rule. The listing names no sponsor, so there is no credit line; add 'Shared with love from our sponsors at <name>.' if there is one. The auction closes Jan 15, so don't post this after that. Reel is silent; add the FoundHer auction track."
+  },
+  {
    "id": "2027-01-14-quote",
    "date": "2027-01-14",
    "type": "quote",
@@ -3140,6 +3459,66 @@
    "asset": "assets/2027-01-14-quote.png",
    "assetName": "FoundHer-quote-2027-01-14.png",
    "notes": "Womanhood quote. Rose Blush background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
+  },
+  {
+   "id": "2027-01-15-event",
+   "date": "2027-01-15",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Creating More Connection in Our Relationships (Wednesday, February 17)",
+   "caption": "Our February Speaker Series is open for reservations.\n\nJon and Ashley Lefrandt join the FoundHer 2027 Speaker Series to talk about creating more connection in our relationships. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, February 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Feb 17: Jon & Ashley Lefrandt at TribeHouse",
+   "asset": "assets/event-lefrandt.mp4",
+   "assetName": "FoundHer-2027-01-15-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-01-17-auction",
+   "date": "2027-01-17",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
+   "id": "2027-01-18-event",
+   "date": "2027-01-18",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: RENEW Retreat (March 2 to 4, 2027)",
+   "caption": "Three days. Just for you.\n\nThree beautiful days to nourish your mind, body, heart and soul. Guided meditations and Kundalini yoga, inspiring speakers and meaningful conversations, delicious healthy food and curated welcome bags.\n\nGather your girlfriends, or come and make new ones.\n\nMarch 2 to 4, 2027 · Park City, Utah\nShared rooms $1,200 and private rooms $1,500 per person, with a $500 deposit to hold your spot. Link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #RenewRetreat #ParkCity #WomensRetreat #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/renew-retreat?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/renew-retreat?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "RENEW Retreat: March 2 to 4, Park City",
+   "asset": "assets/event-renew.mp4",
+   "assetName": "FoundHer-2027-01-18-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Dates, room prices and deposit from the live listing. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-01-20-auction",
+   "date": "2027-01-20",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
   },
   {
    "id": "2027-01-21-quote",
@@ -3156,6 +3535,66 @@
    "notes": "Strength quote. Sage background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
   },
   {
+   "id": "2027-01-22-event",
+   "date": "2027-01-22",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Getting Rid of the Old to Make Space for the New! (Wednesday, March 17)",
+   "caption": "Make space for the new this spring.\n\nKelli France joins the FoundHer 2027 Speaker Series to talk about getting rid of the old to make space for the new. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, March 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-kelli-france-2027-03-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-kelli-france-2027-03-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Mar 17: Kelli France at TribeHouse",
+   "asset": "assets/event-kelli-france.mp4",
+   "assetName": "FoundHer-2027-01-22-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-01-24-auction",
+   "date": "2027-01-24",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
+   "id": "2027-01-25-event",
+   "date": "2027-01-25",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Creating More Connection in Our Relationships (Wednesday, February 17)",
+   "caption": "Bring a friend, or come and meet one.\n\nJon and Ashley Lefrandt join the FoundHer 2027 Speaker Series to talk about creating more connection in our relationships. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, February 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Feb 17: Jon & Ashley Lefrandt at TribeHouse",
+   "asset": "assets/event-lefrandt.mp4",
+   "assetName": "FoundHer-2027-01-25-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-01-27-auction",
+   "date": "2027-01-27",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
    "id": "2027-01-28-quote",
    "date": "2027-01-28",
    "type": "quote",
@@ -3168,6 +3607,66 @@
    "asset": "assets/2027-01-28-quote.png",
    "assetName": "FoundHer-quote-2027-01-28.png",
    "notes": "Friendship quote. Rose Blush background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
+  },
+  {
+   "id": "2027-01-29-event",
+   "date": "2027-01-29",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: RENEW Retreat (March 2 to 4, 2027)",
+   "caption": "Gather your girlfriends. RENEW is in March.\n\nThree beautiful days to nourish your mind, body, heart and soul. Guided meditations and Kundalini yoga, inspiring speakers and meaningful conversations, delicious healthy food and curated welcome bags.\n\nGather your girlfriends, or come and make new ones.\n\nMarch 2 to 4, 2027 · Park City, Utah\nShared rooms $1,200 and private rooms $1,500 per person, with a $500 deposit to hold your spot. Link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #RenewRetreat #ParkCity #WomensRetreat #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/renew-retreat?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/renew-retreat?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "RENEW Retreat: March 2 to 4, Park City",
+   "asset": "assets/event-renew.mp4",
+   "assetName": "FoundHer-2027-01-29-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Dates, room prices and deposit from the live listing. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-01-31-auction",
+   "date": "2027-01-31",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
+   "id": "2027-02-01-event",
+   "date": "2027-02-01",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Getting Rid of the Old to Make Space for the New! (Wednesday, March 17)",
+   "caption": "March Speaker Series: reservations are open.\n\nKelli France joins the FoundHer 2027 Speaker Series to talk about getting rid of the old to make space for the new. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, March 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-kelli-france-2027-03-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-kelli-france-2027-03-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Mar 17: Kelli France at TribeHouse",
+   "asset": "assets/event-kelli-france.mp4",
+   "assetName": "FoundHer-2027-02-01-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-02-03-auction",
+   "date": "2027-02-03",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
   },
   {
    "id": "2027-02-04-quote",
@@ -3184,6 +3683,66 @@
    "notes": "Womanhood quote. Sage background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
   },
   {
+   "id": "2027-02-05-event",
+   "date": "2027-02-05",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: RENEW Retreat (March 2 to 4, 2027)",
+   "caption": "Picture three days in Park City, just for you.\n\nThree beautiful days to nourish your mind, body, heart and soul. Guided meditations and Kundalini yoga, inspiring speakers and meaningful conversations, delicious healthy food and curated welcome bags.\n\nGather your girlfriends, or come and make new ones.\n\nMarch 2 to 4, 2027 · Park City, Utah\nShared rooms $1,200 and private rooms $1,500 per person, with a $500 deposit to hold your spot. Link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #RenewRetreat #ParkCity #WomensRetreat #UtahWomen",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/renew-retreat?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/renew-retreat?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "RENEW Retreat: March 2 to 4, Park City",
+   "asset": "assets/event-renew.mp4",
+   "assetName": "FoundHer-2027-02-05-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Dates, room prices and deposit from the live listing. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-02-07-auction",
+   "date": "2027-02-07",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
+   "id": "2027-02-08-event",
+   "date": "2027-02-08",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Creating More Connection in Our Relationships (Wednesday, February 17)",
+   "caption": "Next week at TribeHouse: more connection in our relationships.\n\nJon and Ashley Lefrandt join the FoundHer 2027 Speaker Series to talk about creating more connection in our relationships. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, February 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Feb 17: Jon & Ashley Lefrandt at TribeHouse",
+   "asset": "assets/event-lefrandt.mp4",
+   "assetName": "FoundHer-2027-02-08-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-02-10-auction",
+   "date": "2027-02-10",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
+  },
+  {
    "id": "2027-02-11-quote",
    "date": "2027-02-11",
    "type": "quote",
@@ -3196,6 +3755,36 @@
    "asset": "assets/2027-02-11-quote.png",
    "assetName": "FoundHer-quote-2027-02-11.png",
    "notes": "Strength quote. Rose Blush background, 1080x1350 feed post. Original wording (not attributed to anyone). No music needed; can also be shared to Stories."
+  },
+  {
+   "id": "2027-02-12-event",
+   "date": "2027-02-12",
+   "type": "event",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "review",
+   "title": "Event: Creating More Connection in Our Relationships (Wednesday, February 17)",
+   "caption": "Next Wednesday at TribeHouse.\n\nJon and Ashley Lefrandt join the FoundHer 2027 Speaker Series to talk about creating more connection in our relationships. Our monthly midday gatherings at TribeHouse: come for the conversation, and stay to meet the women around you.\n\nWednesday, February 17 · 12 to 2 PM · TribeHouse, Pleasant Grove\nReserve your spot, link in bio.\n\nWhere you find your people.",
+   "hashtags": "#FoundHerTribe #FindYourPeople #UtahWomen #UtahEvents #PleasantGrove #UtahCounty #SpeakerSeries",
+   "links": {
+    "instagram": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=instagram&utm_medium=social&utm_campaign=events",
+    "facebook": "https://foundhertribe.app/e/speaker-series-lefrandt-2027-02-17?utm_source=facebook&utm_medium=social&utm_campaign=events"
+   },
+   "linktreeTitle": "Feb 17: Jon & Ashley Lefrandt at TribeHouse",
+   "asset": "assets/event-lefrandt.mp4",
+   "assetName": "FoundHer-2027-02-12-event.mp4",
+   "assetType": "video/mp4",
+   "notes": "Facts from the live event listing (16 Dec 2026). Price ($40) from the listing left off the caption; add if you want. Reel is shared with this event's other posts; silent, so add music in Instagram."
+  },
+  {
+   "id": "2027-02-14-auction",
+   "date": "2027-02-14",
+   "type": "auction",
+   "order": 1,
+   "platform": "Instagram + Facebook",
+   "status": "placeholder",
+   "title": "Auction feature (item to confirm)",
+   "assetNote": "[CONFIRM] Waiting on the next auction: the Swig and Target auctions close Jan 15. The weekly task fills this once a new auction is live."
   },
   {
    "id": "2027-02-18-quote",

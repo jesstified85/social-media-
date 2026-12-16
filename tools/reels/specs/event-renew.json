@@ -1,0 +1,96 @@
+{
+  "theme": "sage",
+  "category": "Retreat",
+  "duration": 14.7,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.2
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 104,
+          "lines": [
+            [
+              "Reconnect.",
+              false
+            ],
+            [
+              "Rediscover.",
+              false
+            ],
+            [
+              "Renew.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "RENEW RETREAT",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "body",
+          "text": "Three days in Park City to nourish your mind, body, heart and soul.",
+          "size": 40
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.6,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "WHAT'S INCLUDED",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "bullet",
+          "text": "Guided meditations and Kundalini yoga"
+        },
+        {
+          "kind": "bullet",
+          "text": "Inspiring speakers and meaningful conversations"
+        },
+        {
+          "kind": "bullet",
+          "text": "Delicious, healthy food"
+        },
+        {
+          "kind": "bullet",
+          "text": "Curated welcome bags"
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "RENEW Retreat",
+    "summary": "March 2 to 4, 2027 in Park City, Utah.",
+    "eyebrow": "SAVE YOUR SPOT, IN THE APP",
+    "button": "SAVE MY SPOT",
+    "start": 12.2
+  }
+}

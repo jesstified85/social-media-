@@ -1,0 +1,82 @@
+{
+  "theme": "rose",
+  "category": "Daily Question",
+  "duration": 10.7,
+  "still_times": [
+    0,
+    6.4,
+    10.2
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 76,
+          "lines": [
+            [
+              "What's the most",
+              false
+            ],
+            [
+              "thoughtful gift",
+              false
+            ],
+            [
+              "you've ever given",
+              false
+            ],
+            [
+              "someone?",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.6,
+      "end": 8.6,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "TODAY'S DAILY QUESTION",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "headline",
+          "size": 84,
+          "lines": [
+            [
+              "Answer it.",
+              false
+            ],
+            [
+              "Read what other",
+              false
+            ],
+            [
+              "women shared.",
+              true
+            ]
+          ]
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "Today's Daily Question",
+    "summary": "What's the most thoughtful gift you've ever given someone?",
+    "eyebrow": "ANSWER IT, IN THE APP",
+    "button": "ANSWER NOW",
+    "start": 8.2
+  }
+}

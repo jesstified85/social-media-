@@ -1,0 +1,85 @@
+{
+  "theme": "terracotta",
+  "category": "Events",
+  "duration": 14.5,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.0
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 100,
+          "lines": [
+            [
+              "An evening",
+              false
+            ],
+            [
+              "just for you.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "THE ART OF THRIVING",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "body",
+          "text": "Creating a Life of Health, Balance & Joy, with Kara Elmore and Jen Krebs.",
+          "size": 40
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 84,
+          "lines": [
+            [
+              "Come alone.",
+              false
+            ],
+            [
+              "Leave with friends.",
+              true
+            ]
+          ],
+          "gap": 56
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "The Art of Thriving",
+    "summary": "Thursday, January 7, 6:30 PM at TribeHouse, Pleasant Grove.",
+    "eyebrow": "RESERVE YOUR SPOT, IN THE APP",
+    "button": "RESERVE MY SPOT",
+    "start": 12.0
+  }
+}

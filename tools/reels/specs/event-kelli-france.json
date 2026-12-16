@@ -1,0 +1,93 @@
+{
+  "theme": "terracotta",
+  "category": "Events",
+  "duration": 14.5,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.0
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 96,
+          "lines": [
+            [
+              "Make space",
+              false
+            ],
+            [
+              "for the new.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "FOUNDHER SPEAKER SERIES",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "body",
+          "text": "Kelli France on getting rid of the old to make space for the new.",
+          "size": 40
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 80,
+          "lines": [
+            [
+              "Come for",
+              false
+            ],
+            [
+              "the conversation.",
+              false
+            ],
+            [
+              "Stay to meet",
+              true
+            ],
+            [
+              "the women around you.",
+              true
+            ]
+          ],
+          "gap": 56
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "Getting Rid of the Old to Make Space for the New!",
+    "summary": "Wednesday, March 17, 12 to 2 PM at TribeHouse, Pleasant Grove.",
+    "eyebrow": "RESERVE YOUR SPOT, IN THE APP",
+    "button": "RESERVE MY SPOT",
+    "start": 12.0
+  }
+}

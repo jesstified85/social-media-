@@ -1,0 +1,91 @@
+{
+  "theme": "rose",
+  "category": "Auctions",
+  "duration": 14.5,
+  "still_times": [
+    0,
+    5.8,
+    10.0,
+    14.0
+  ],
+  "photo_source": "Text-only layout on FoundHer brand plates; no third-party photos.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "top": 600,
+      "items": [
+        {
+          "kind": "headline",
+          "size": 100,
+          "lines": [
+            [
+              "Two prizes.",
+              false
+            ],
+            [
+              "Bid your coins.",
+              true
+            ]
+          ]
+        }
+      ],
+      "instant": true
+    },
+    {
+      "start": 4.0,
+      "end": 8.2,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "UP FOR BIDS",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "bullet",
+          "text": "$50 Swig gift card"
+        },
+        {
+          "kind": "bullet",
+          "text": "$50 Target gift card"
+        }
+      ],
+      "stagger": 0.45
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "top": 600,
+      "items": [
+        {
+          "kind": "eyebrow",
+          "text": "EARN COINS",
+          "rule": true,
+          "gap": 46
+        },
+        {
+          "kind": "bullet",
+          "text": "Come to events"
+        },
+        {
+          "kind": "bullet",
+          "text": "Answer the Daily Question"
+        },
+        {
+          "kind": "bullet",
+          "text": "Connect with other women"
+        }
+      ],
+      "stagger": 0.45
+    }
+  ],
+  "end_card": {
+    "title": "FoundHer auctions",
+    "summary": "Two gift cards are up for bids now.",
+    "eyebrow": "BID YOUR COINS, IN THE APP",
+    "button": "SEE THE AUCTIONS",
+    "start": 12.0
+  }
+}
